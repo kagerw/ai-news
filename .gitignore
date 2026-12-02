@@ -1,0 +1,4 @@
+tools/
+*.log
+_candidates.json
+Thumbs.db
