@@ -33,6 +33,33 @@ window.NEWS["2026-12-16"] = {
      "tag": "見出しのみ確認"
     },
     {
+     "title": "Google、意思決定モデル「Gemini Decision 2」を公開。ベンチマークで最高性能",
+     "paragraphs": [
+      "Googleが12月15日(現地時間)、意思決定モデル「Gemini Decision 2」をリリースした。通常の生成モデルのようにテキストを続けて生成するのではなく、複数の選択肢への判断を信頼度スコア付きで出力するタイプのモデルで、11月に出た「Gemini Decisions 1」の更新版にあたる。",
+      "テキスト、JSON、PDF、画像、音声、動画を入力できる。大量のPDFから署名が未完了の文書を探す、道路の動画から赤い車の数を数える、コールセンターの通話から問い合わせの種類を判定する、といった使い方が紹介されている。Google社内でもYouTubeやGoogleショッピングのおすすめ表示の改善に使われているという。",
+      "第三者機関Artificial Analysisの総合指標「Decision Index v2.1」では、GLiDE v1.3と並んで既存の意思決定モデルの中で最高性能と評価された。APIの料金は入力100万トークンあたり0.1ドル(約16円)。"
+     ],
+     "bullets": [
+      "比較対象はLiquid d1.3-ultra、Perplexity Decider v1.3、TypeSafe Jev 1.14など。多くのテストで最高スコア",
+      "2026年9月の「Jev」を皮切りに、意思決定モデルの開発が各社で活発化している(GIGAZINEの解説)"
+     ],
+     "sources": [
+      {
+       "name": "GIGAZINE",
+       "url": "https://gigazine.net/news/20261216-google-gemini-decision-2/"
+      },
+      {
+       "name": "Google公式ブログ(Gemini Decision 2)",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+      },
+      {
+       "name": "Decisions API(Google AI Studio)",
+       "url": "https://aistudio.google.com/docs/decisions-api"
+      }
+     ],
+     "tag": "本文確認"
+    },
+    {
      "title": "GoogleがGeminiエージェントとGemini Liveの大幅更新を発表",
      "paragraphs": [
       "Googleの公式ブログに、「先回りして動くよう作られた新しいGeminiエージェント」と「これまでで最大のGemini Live更新」の記事が出ている。The Vergeは、Geminiのコンピューター操作機能がMacで無料になったと報じている。さらに、Googleの公式ブログには「Gemini Decision 2: フロンティアの意思決定モデル」という記事もある。"
@@ -567,7 +594,7 @@ window.NEWS["2026-12-16"] = {
   }
  ],
  "notes": [
-  "記事の本文まで読んだのは5件(Nemotron 3.5 Decision、Meta Muse、Goodfire、Allstate、Gartner調査)。「見出しのみ確認」は見出しと概要からの要約で、詳細は出典リンク先で確認してください。",
+  "記事の本文まで読んだのは6件(Nemotron 3.5 Decision、Meta Muse、Goodfire、Allstate、Gartner調査、Gemini Decision 2)。「見出しのみ確認」は見出しと概要からの要約で、詳細は出典リンク先で確認してください。",
   "出典のうちニュースサイト名のリンクはGoogleニュース経由のものがあり、開くと元記事に転送されます。",
   "取得に失敗したフィード: VentureBeat(HTTP 429)。The Vergeは今回0件でした。"
  ]
