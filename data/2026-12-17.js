@@ -26,6 +26,37 @@ window.NEWS["2026-12-17"] = {
      ]
     },
     {
+     "title": "Google、音声会話AI「Gemini Live 1」と全二重の「Gemini Live Duplex 1」を公開",
+     "paragraphs": [
+      "Googleが12月16日(現地時間)、音声会話AI「Gemini Live 1」と「Gemini Live Duplex 1」をリリースした。Gemini Live 1は、12月2日に出た「Gemini 4 Live」と同じ技術基盤で作られ、70以上の言語に対応する。入力はテキスト・画像・音声・動画で、出力は音声と字幕テキスト。",
+      "Gemini Live Duplex 1は「全二重」のモデルで、従来のように相手の発話が終わるのを待たずに、相手が話している間に相づちを打ったり、割り込んで話したりできる。動画入力にも対応し、カメラに映るものを見ながら応答できる。ただし、言語は英語のみに最適化されている。",
+      "第三者機関Artificial Analysisの音声会話AIの測定では、Duplex 1が対象の中で最高性能、Live 1が同率2位だった。Googleが作った音声会話のベンチマーク「LiveAV-Bench」では、両モデルとも競合のGPT-Realtime-2.1やQwen3.8-Omniを大きく上回ったという。どちらもAPIで利用できる。"
+     ],
+     "bullets": [
+      "Live 1: 70以上の言語、テキスト・画像・音声・動画を入力、音声と字幕を出力",
+      "Live Duplex 1: 全二重(話している間の相づち・割り込みが可能)、動画入力対応、英語のみ最適化"
+     ],
+     "sources": [
+      {
+       "name": "GIGAZINE",
+       "url": "https://gigazine.net/news/20261217-gemini-live-duplex-1/"
+      },
+      {
+       "name": "Google公式ブログ(Gemini Live 1 / Live Duplex 1)",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+      },
+      {
+       "name": "Gemini Live 1(Google AI Studio)",
+       "url": "https://aistudio.google.com/docs/models/gemini-live-1"
+      },
+      {
+       "name": "Gemini Live Duplex 1(Google AI Studio)",
+       "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1"
+      }
+     ],
+     "tag": "本文確認"
+    },
+    {
      "title": "Meta「Muse」が画像・動画の生成に対応、米国ではMetaのAIグラスにも",
      "paragraphs": [
       "MuseのエージェントがMetaの各アプリ間で共有できる画像・動画を生成できるようになったと報じられている。別の記事では、米国のMeta AIグラスでMuseが使えるようになり、連携アプリの利用、端末をまたいだ会話の継続、独自のウェイクワードに対応するとされている。"
@@ -344,7 +375,7 @@ window.NEWS["2026-12-17"] = {
   }
  ],
  "notes": [
-  "記事本文まで読んだのは4件(Google Titanium、米4州の提訴、元研究者の宣誓供述、NVIDIAフアン氏の時系列)。ただし後半が省略された記事もあり、読めた範囲での要約。「見出しのみ確認」は見出しと概要からの要約で、詳細は出典リンク先で確認してください。",
+  "記事本文まで読んだのは5件(Google Titanium、米4州の提訴、元研究者の宣誓供述、NVIDIAフアン氏の時系列、Gemini Live Duplex 1)。ただし後半が省略された記事もあり、読めた範囲での要約。「見出しのみ確認」は見出しと概要からの要約で、詳細は出典リンク先で確認してください。",
   "取得に失敗したフィード: VentureBeat(HTTP 429)、Googleニュース英語版(HTTP 429)。The Vergeは該当記事なし。",
   "出典のうちニュースサイト名のリンクにはGoogleニュース経由のものがあり、開くと元記事に転送されます。"
  ]
