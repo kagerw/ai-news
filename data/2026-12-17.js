@@ -26,7 +26,7 @@ window.NEWS["2026-12-17"] = {
      ]
     },
     {
-     "title": "Google、音声会話AI「Gemini Live 1」と全二重の「Gemini Live Duplex 1」を公開",
+     "title": "【続報】Google、音声会話AI「Gemini Live 1」と全二重の「Gemini Live Duplex 1」を公開",
      "paragraphs": [
       "Googleが12月16日(現地時間)、音声会話AI「Gemini Live 1」と「Gemini Live Duplex 1」をリリースした。Gemini Live 1は、12月2日に出た「Gemini 4 Live」と同じ技術基盤で作られ、70以上の言語に対応する。入力はテキスト・画像・音声・動画で、出力は音声と字幕テキスト。",
       "Gemini Live Duplex 1は「全二重」のモデルで、従来のように相手の発話が終わるのを待たずに、相手が話している間に相づちを打ったり、割り込んで話したりできる。動画入力にも対応し、カメラに映るものを見ながら応答できる。ただし、言語は英語のみに最適化されている。",
@@ -140,16 +140,6 @@ window.NEWS["2026-12-17"] = {
       {
        "name": "Investing.com(Bloomberg引用)",
        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vWlV3akFhR25LUjZTZ24yT1pBVFVTVXlIYTVoRGw1TF9mZGV5M3RhSThxeGhqWkJ1TUxRMW5QME5tYWtNN3Vpb213bU1DTHpXT2pwMHhpSkI4UGw2c3dZbU1Fbm5HNWdSanNVN2dMZ0E?oc=5"
-      }
-     ],
-     "tag": "見出しのみ確認"
-    },
-    {
-     "title": "Perplexity、企業価値350億ドルと評価 NVIDIAも出資と報道",
-     "sources": [
-      {
-       "name": "매일경제",
-       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XQ3ZWN1FhNWJkbnRLU1NCS2JXODBpQVFycjIyQnBwSjJNTVNUSFFQTEpiVWRfWFVsWWE5VnhvZXFGV041Y0pqT3Ixcw?oc=5"
       }
      ],
      "tag": "見出しのみ確認"

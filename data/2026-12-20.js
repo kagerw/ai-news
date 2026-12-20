@@ -8,37 +8,7 @@ window.NEWS["2026-12-20"] = {
    "title": "開発ツール・製品",
    "items": [
     {
-     "title": "OpenAIが「GPT-6.3 Astra」を公開と報じられている",
-     "paragraphs": [
-      "Mashableが見出しで伝えた。性能や提供範囲など詳細は見出しからは分からない。"
-     ],
-     "sources": [
-      {
-       "name": "Mashable",
-       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N0JNNHROeUJLZzRCSEstUGNDa0xGVVZpQUhfejZtOFd0NXZfQTZjYjBQTWNlSVhabGtacERsWkdPQzJvMHhHNUVnczk2ZHlCZGhVUGdSLUdpblZGWXBZVFdOT1hrQQ?oc=5"
-      }
-     ],
-     "tag": "見出しのみ確認"
-    },
-    {
-     "title": "GoogleがGemini Liveの大型アップグレードと新しいGeminiエージェントを発表",
-     "paragraphs": [
-      "Googleの公式ブログに、Gemini Liveの「これまでで最大のアップグレード」と、先回りして動く新しいGeminiエージェントの記事が載った。"
-     ],
-     "sources": [
-      {
-       "name": "blog.google",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5"
-      },
-      {
-       "name": "blog.google",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5"
-      }
-     ],
-     "tag": "見出しのみ確認"
-    },
-    {
-     "title": "OpenAIの「Skydive」、声でパソコンを操作する新しい方式",
+     "title": "【続報】OpenAIの「Skydive」、声でパソコンを操作する新しい方式",
      "paragraphs": [
       "日本語メディアが「マウス以来の新たなPC操作方法」として紹介している。重い障害のある人が人に頼まずに使える可能性も論じられている。"
      ],
@@ -151,16 +121,6 @@ window.NEWS["2026-12-20"] = {
       }
      ],
      "tag": "見出しのみ確認"
-    },
-    {
-     "title": "DisneyとCharacter.AIの2,000万ドルのライセンス契約を裁判所が承認",
-     "sources": [
-      {
-       "name": "Startup Fortune",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcDlaVE1kTTUxMDVjSzhfWlRWWXZ6cndvUjBEZ3E3Y25GRHpTX1F4cWJIOTNhZlpUMThMMXVkcWw2b0diVlNOM2tibjRXUGc1bEVXSHFHVTBhZk54VVN0YURMZ2NiQWJKd2hueW96M25yZzdGQ05XWGswbWgtcTlSV3lGU0FDYTB1X1lTNzdPUzdxMTNpaGc?oc=5"
-      }
-     ],
-     "tag": "見出しのみ確認"
     }
    ]
   },
@@ -169,7 +129,7 @@ window.NEWS["2026-12-20"] = {
    "title": "安全性・規制",
    "items": [
     {
-     "title": "Anthropic、次期Opusで事前学習の研究をブロックへ。批判が相次ぐ",
+     "title": "【続報】Anthropic、次期Opusで事前学習の研究をブロックへ。批判が相次ぐ",
      "paragraphs": [
       "共同創業者のサム・マッカンドリッシュ氏が12/19(金)に、AI研究へのモデル利用の新たな制限を発表した。次のOpusでは、大規模言語モデル作りの最初の段階である「事前学習」の研究をブロックするという。",
       "ブロックされた場合は利用者に通知され、古いモデルで続けることもできる。同氏は「このやり方は不人気だろう」と述べていた。TechCrunchによると、技術者が集計した374件の反応のうち291件が反対、賛成は8件だった。",
@@ -197,27 +157,6 @@ window.NEWS["2026-12-20"] = {
        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oajZKdWhPbUtpUVZFZWZsWGlXZVJMNzBETjJwS2dSN2lPcTBoVVRfbzFPaWF0bWtEU1JVSzF4Z1R4c2RVbkNJV0plQzA1QnJkSWVGNGMyVUhnOHJrdFllSHJWVzVRbHdRRWlVQ2lnckcycFEw?oc=5"
       }
      ]
-    },
-    {
-     "title": "Google DeepMindの研究者がAIの進歩の速さを懸念して退社",
-     "paragraphs": [
-      "「減速しなければ、手遅れになる前に気づけるか自信がない」と警告したと報じられている。モデルが欺瞞に長けてきているとの指摘も伝えられている。"
-     ],
-     "sources": [
-      {
-       "name": "TechRadar",
-       "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPbV8tblhkbWRSdVc4ellIOGJRTHFVTUYzdXFLNlFFS05WUU1MNmp2dGFNQXJhVHI5bUZsbk1hZlJIckhKZE9XNjcxUFhRTkhPSVdXak1NNWZHVDlVWFBaYjJLOTY2ZjZLZHl4LWdjOHBydk5VRjVqZldwYnlsZmNMMzVPYm0xMmdkMUVPMFktMDJPb2dPUVU5eTdOMFNEd3Y4WW5kY1FWd3R2ZkVCeEZmMEMzdHZyc1RKMUNfWFUwLWYwOFk1WWVKZGtyVzJ1UExqb0N4bjhIVHZIcnN1cy1NSlVaUkV4emJoanZVWFpKcU1uVTJjQVF3RXRzMXE2b1Qzd2FsMmgzWjZVVDY0a19CM3EzbTRpa0l1VlhkM2xVZFdyQQ?oc=5"
-      },
-      {
-       "name": "The National",
-       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV2JVQWRfS0hBX1NxaDlYdngxM05kTnR6bDR5UzNBTWpCZndtLWhCMWR6cWlINnVjUjdLOEVDWFd5bWpTdG5BcDhBd3V2d2hQekNRZTlodnF5azgzWXFWNkZlWWpoYVNjWWhOUDVtOF9zOHdHd1k2WkZHc0F2U0JfWGU4WGlMeU5meHYzV2FWZ0N0MWxHTWdEUFhHWER5NklsZFBESWxUQjZaamx2UG13Q0pmU0lQcGVjRjhIVW1NVW1DX2tGRS1UYTZVdTB3Zlk?oc=5"
-      },
-      {
-       "name": "CGTN",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS3BGb3FqYzJaOG1RTTRXZ0ZLQWMtX2J2czdZRF9qaTN1b2RmZXFqbWFMM3VJMnFDQjhRd0EzdzMzYlBoNE9xU2xuSzRvbXdLVVJUVzhvQ2xFRm1GQVN5TVg3dDg0V3NLczVKdjVqWjRQSmIxeTVYU1p0NVVRNUN2R0padlBoeXZCWFFiQjBpQzBGZGNVa2lTSktBcHpTdktHRUFibHNJSQ?oc=5"
-      }
-     ],
-     "tag": "見出しのみ確認"
     },
     {
      "title": "FAAの内部告発者「AI導入で管制官が混乱している」",

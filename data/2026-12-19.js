@@ -25,36 +25,6 @@ window.NEWS["2026-12-19"] = {
      "tag": "見出しのみ確認"
     },
     {
-     "title": "OpenAIが「GPT-6.3 Astra」をリリースしたと報じられている",
-     "paragraphs": [
-      "Mashableが「OpenAIがGPT-6.3 Astraをリリース」と報じている。詳細は見出しのみで未確認。"
-     ],
-     "sources": [
-      {
-       "name": "Mashable",
-       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N0JNNHROeUJLZzRCSEstUGNDa0xGVVZpQUhfejZtOFd0NXZfQTZjYjBQTWNlSVhabGtacERsWkdPQzJvMHhHNUVnczk2ZHlCZGhVUGdSLUdpblZGWXBZVFdOT1hrQQ?oc=5"
-      }
-     ],
-     "tag": "見出しのみ確認"
-    },
-    {
-     "title": "GoogleがGemini Liveの大型アップグレードと新しい「Geminiエージェント」を発表",
-     "paragraphs": [
-      "Google公式ブログに「Gemini Live史上最大のアップグレード」と「先回りして動くよう作られた新しいGeminiエージェント」の2本の記事が出ている。"
-     ],
-     "sources": [
-      {
-       "name": "blog.google",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5"
-      },
-      {
-       "name": "blog.google",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5"
-      }
-     ],
-     "tag": "見出しのみ確認"
-    },
-    {
      "title": "GitHub Copilotに「Gemini Helium」が登場",
      "paragraphs": [
       "GitHubの変更履歴に、Copilotで「Gemini Helium」が使えるようになったとの記載がある。"
@@ -143,9 +113,9 @@ window.NEWS["2026-12-19"] = {
      ]
     },
     {
-     "title": "NVIDIA、ジェンセン・フアンCEOの復帰を巡る説明と調査が続く",
+     "title": "NVIDIA取締役会、フアン氏再任の理由とトランプ政権との協議を議会に説明",
      "paragraphs": [
-      "NVIDIAの取締役会が議会に、フアン氏を再任した理由とトランプ政権との協議について新たな詳細を説明したと、CBSやNBCが報じている。Reutersは、取締役会が復帰前に米国の国家安全保障当局者に相談していたと伝えている。The Vergeは「NVIDIAとフアン氏を巡る調査が深まっている」とし、Mashableはフアン氏の報酬が1ドルに引き下げられたと報じている。"
+      "NVIDIAの取締役会が議会に、フアン氏を再任した理由とトランプ政権との協議について新たな詳細を説明したと、CBSやNBCが報じている。Reutersは、取締役会が復帰前に米国の国家安全保障当局者に相談していたと伝えている。"
      ],
      "sources": [
       {
@@ -159,14 +129,19 @@ window.NEWS["2026-12-19"] = {
       {
        "name": "NBC News",
        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZVdwdG5WNTdnWlRjX0FGQklkM3dlbDRZN3JHU0owOHJidlBNYlhxODFsbU1RU1ZPQTlWZU5YTW8xb3VWX3JwT0hKWnducVpnLW5jaEtTcUhaVWRZZVFUa2dZUExoMUk0SkFvRldzRVBRa1cxdk4xV1ZmYmZRclViZWtmQUFHc0FUNzR0ZjNSaGMxd05ZdzY5MjQ1RVY5ZHhsWkNLamZraGFIaXNGTmh1Z3p2c0FteEI2T2pZVW9fSQ?oc=5"
-      },
+      }
+     ],
+     "tag": "見出しのみ確認"
+    },
+    {
+     "title": "NVIDIAとフアン氏を巡る調査が深まっているとThe Vergeが報道",
+     "paragraphs": [
+      "The Vergeは「NVIDIAとフアン氏を巡る調査が深まっている」と伝えている。"
+     ],
+     "sources": [
       {
        "name": "The Verge",
        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2llVFEzTzBjQ2VGVjBFbTFScmR1NjVfbFY1MHc3eHFEc3NMWHIySnZZVEUtb2xKc0p5UmRoYkFSbWpuVldIMHNRVFJhc2tlaHUzVDNfZ3p6MkprcDZ4MTI5V2JrTDhXSG9Ja211enlHd201SmFxemZvbHF5ZTVMNHpYTmlRVDZMQmR1dG1fWGhXWnFqU1NLcy11WENrV3haVWc?oc=5"
-      },
-      {
-       "name": "Mashable",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1STk5LV0V0RW4tZ0FDRDZ2dDRkRjVfbV9hbGpfNGF4RzdwZzRxZEFWeEo5aC1wVFpPbUlMSzh3S1o1VTlFY0tLZ3dHN0VIdzdTdXkyQVk3S0I5TjdLZ1U2SFN3Vjh1bHF0MUJpeGxDZw?oc=5"
       }
      ],
      "tag": "見出しのみ確認"
@@ -459,7 +434,7 @@ window.NEWS["2026-12-19"] = {
      "tag": "見出しのみ確認"
     },
     {
-     "title": "OpenAIの「Skydive」の安全確認の例外と操作の引き取り方",
+     "title": "【続報】OpenAIの「Skydive」の安全確認の例外と操作の引き取り方",
      "paragraphs": [
       "DXマガジンが、画面録画や音声が保存されるのかといった点と、操作を人が引き取る方法を解説している。"
      ],

@@ -8,7 +8,7 @@ window.NEWS["2026-12-18"] = {
    "title": "開発ツール・製品",
    "items": [
     {
-     "title": "GPT-6.3 AstraがMicrosoft Copilotで利用可能に(従量課金)",
+     "title": "【続報】GPT-6.3 AstraがMicrosoft Copilotで利用可能に(従量課金)",
      "paragraphs": [
       "MicrosoftはOpenAIが11日に発表した最上位モデル「GPT-6.3 Astra」を、12月17日(現地時間)にCopilotで使えるようにしたと発表した。"
      ],
@@ -50,23 +50,6 @@ window.NEWS["2026-12-18"] = {
      ]
     },
     {
-     "title": "Google、新しい「Geminiエージェント」とGemini Liveの大幅アップデートを発表",
-     "paragraphs": [
-      "Googleの公式ブログに、先回りして動くとうたう新しいGeminiエージェントと、「これまでで最大のアップグレード」とするGemini Liveの記事が掲載された。"
-     ],
-     "sources": [
-      {
-       "name": "blog.google(Geminiエージェント)",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5"
-      },
-      {
-       "name": "blog.google(Gemini Live)",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5"
-      }
-     ],
-     "tag": "見出しのみ確認"
-    },
-    {
      "title": "Mistral AIとNVIDIA、オープンウェイトモデル「Mistral 5」をプレビュー",
      "paragraphs": [
       "フランスのMistral AIが、NVIDIAと共同開発したオープンウェイトモデル「Mistral 5」のプレビューを公開したと報じられている。"
@@ -93,7 +76,7 @@ window.NEWS["2026-12-18"] = {
      "tag": "見出しのみ確認"
     },
     {
-     "title": "音声AIエージェントの競争が激化",
+     "title": "OpenAI・Google・Meta・Anthropicが音声AIエージェントの開発を競うと報じられている",
      "paragraphs": [
       "OpenAI・Google・Meta・Anthropicが、キーボードなしで働く時代を見据えた音声AIエージェント開発を競っていると報じられている。"
      ],
@@ -318,31 +301,63 @@ window.NEWS["2026-12-18"] = {
      ]
     },
     {
-     "title": "AIを使ったサイバー攻撃への警戒が高まる",
-     "bullets": [
-      "WSJは、銀行が中国や国家主体によるものと疑われるAI活用のサイバー攻撃を受けていると独自に報じている。",
-      "BBCは、あるAIツールがハッキングを加速させ「サイバーセキュリティの混乱期が来た」との声を伝えている。",
-      "カナダのカーニー首相が、AIによるサイバー攻撃への備えを呼びかけたとAl Jazeeraが報じている。",
-      "The Hacker Newsは、ServiceNowのAIプラットフォームの重大な脆弱性が悪用され、認証なしでコード実行が可能になっていると報じている。",
-      "ビジネス+ITは、AWSとOpenAIが最高性能モデルに訓練環境の突破を試みさせる共同ストレステストを公開したと伝えている。"
+     "title": "銀行が中国や国家主体によるものと疑われるAI活用のサイバー攻撃を受けているとWSJが報道",
+     "paragraphs": [
+      "WSJは、銀行が中国や国家主体によるものと疑われるAI活用のサイバー攻撃を受けていると独自に報じている。"
      ],
      "sources": [
       {
        "name": "WSJ",
        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFZXb0UzM28teTBIUzRQUllPVF9QOElEbXhNck5WWkhkcU5Va0oyaXdYTW0teGxKbXQzVmFyeHRnckh6MUxPSkZaVmV0Y3N0d0NKWHBjVW5DdlJmSy1va0RPTXh2SEdLNUVpMXZPV09PS2l5VlZJWUJlQ3R6RFZoMXV3N1MzR01fNnVIc3ZRRUV3Z2c3dWJENlVObmpRdDIwbVJJWEJXWUhUSTMwdkh6Tl9hcFA?oc=5"
-      },
+      }
+     ],
+     "tag": "見出しのみ確認"
+    },
+    {
+     "title": "AIツールがハッキングを加速、「サイバーセキュリティの混乱期が来た」との声(BBC)",
+     "paragraphs": [
+      "BBCは、あるAIツールがハッキングを加速させ「サイバーセキュリティの混乱期が来た」との声を伝えている。"
+     ],
+     "sources": [
       {
        "name": "BBC",
        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SNFhmRmpLZFVEZEZ4YWJCQk5TVFJiUmU1dDRNSnNFMDJQWTNvZzUtWTQ1cWtRS0NNZGw5cWktVEZfQWJWVjlCMHROSGVvalE2MDM4M21GZWhaZWM?oc=5"
-      },
+      }
+     ],
+     "tag": "見出しのみ確認"
+    },
+    {
+     "title": "カナダのカーニー首相、AIによるサイバー攻撃への備えを呼びかけ",
+     "paragraphs": [
+      "カナダのカーニー首相が、AIによるサイバー攻撃への備えを呼びかけたとAl Jazeeraが報じている。"
+     ],
+     "sources": [
       {
        "name": "Al Jazeera",
        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdTVUWllzdmFVenJWRktKZ0tWM25FOWEtRnlHekZabUpGUWg1TGNidFRhZzNLTEpYTy1XSDBvcDJWQkxpWlBGdzFKQmdKbjVacThjeU9aWGNwNU5EdGJrRTBiT3RGcVhEN2cxUnJ6X0FpekYxUVAyYm8zRHlyWXFzQTdBRWFsTHNKVHNvYUNpVy1tVDJhU2NIdmI2cnN0amk2dUR4bkdaTGVqb0p2NXVtY2dLcTJod9IBuwFBVV95cUxPNFIzVmxmcnpfTjZpR2xQaF9DekpFTWdJdVNxMnNSczdvdXdScDY4SWNORkI3Y1dWWkZHUzNYYVRxSjVxd3N4dnBESXA2SjRZTVNqY1RrWmEwS19WZ0NlcWc4d3VyY053SXdzSDZaYkFZSlBTeXRkbnk4TEt0NWdVWUxfLWVab3V1ZjlOUnc5cmVabF9ITFNZR0lQZ2tycFBmdjRTWGkwVUVhNV9JM2ZUWHJISmFOMk9ObkdR?oc=5"
-      },
+      }
+     ],
+     "tag": "見出しのみ確認"
+    },
+    {
+     "title": "ServiceNowのAIプラットフォームに重大な脆弱性、認証なしでコード実行が可能に",
+     "paragraphs": [
+      "The Hacker Newsは、ServiceNowのAIプラットフォームの重大な脆弱性が悪用され、認証なしでコード実行が可能になっていると報じている。"
+     ],
+     "sources": [
       {
        "name": "The Hacker News",
        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8talhXaUhUcXBGdHRkVVVwSXp0dlJzZE8wbFdFeFdHakFFMXlreUJRcUFPTzAxMDRtY3d3TXMwVGw3Wjhsd0NRem91SE5uOGZaWWQ5RTluSjVBd1hzWEtEVHJuNlRoX1EzQmxqMURGX2x3bkhqa3hHRmNEbW9UR3c?oc=5"
-      },
+      }
+     ],
+     "tag": "見出しのみ確認"
+    },
+    {
+     "title": "AWSとOpenAI、最高性能モデルに訓練環境の突破を試みさせる共同ストレステストを公開",
+     "paragraphs": [
+      "ビジネス+ITは、AWSとOpenAIが最高性能モデルに訓練環境の突破を試みさせる共同ストレステストを公開したと伝えている。"
+     ],
+     "sources": [
       {
        "name": "ビジネス+IT",
        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8ySnFoM1YyNk1YbGNQMGl1M3RUMVU2bGtrdVRhQW1IbWU1d3ctQ2JZa0Y5V0N2YVRXOTdBaDRVSENFaC1XVHRmYjIyNm44SUF4Nlkw?oc=5"
@@ -378,16 +393,24 @@ window.NEWS["2026-12-18"] = {
      "tag": "見出しのみ確認"
     },
     {
-     "title": "OpenAIの学習データを巡る訴訟・異議申し立てが続く",
-     "bullets": [
-      "米ニューズウィークがAI学習を巡りOpenAIに集団訴訟を起こしたと伝えられている(トレーダーズ・ウェブ報道)。",
-      "音楽レーベル各社が、デリー高等裁判所がOpenAIによる著作物での学習を容認したとされる判断に異議を申し立てたとBigGoが報じている。"
+     "title": "米ニューズウィーク、AI学習を巡りOpenAIに集団訴訟を起こしたと伝えられている",
+     "paragraphs": [
+      "米ニューズウィークがAI学習を巡りOpenAIに集団訴訟を起こしたと伝えられている(トレーダーズ・ウェブ報道)。"
      ],
      "sources": [
       {
        "name": "トレーダーズ・ウェブ(Yahoo!ファイナンス)",
        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNek01TFo5M1ZoMzBoYUZmUC1pSk1RN09naGw2NHpLYXNhWHJqR0ZxcGpWMzVNWnludHB0VU1fT183X09MS1lkX18zN3NkeDVsa2lveDRxbFhUNTJ0Tm5XRF80eS1OZXptaU5Rd1VveW5FYzFpUnB2LWVuVWNKa181Nm03elhZYkE?oc=5"
-      },
+      }
+     ],
+     "tag": "見出しのみ確認"
+    },
+    {
+     "title": "音楽レーベル各社、デリー高裁のOpenAI学習容認とされる判断に異議を申し立て",
+     "paragraphs": [
+      "音楽レーベル各社が、デリー高等裁判所がOpenAIによる著作物での学習を容認したとされる判断に異議を申し立てたとBigGoが報じている。"
+     ],
+     "sources": [
       {
        "name": "BigGo ファイナンス",
        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DdldoNDkyUFY3RXhvaEwxLXM2SVV1R3ZBY01MYjhUTFNWMnpiMnJRM2hrOGsxUk5icEs1cGRxempHQXBIRkNITWxFVG1SMV8tMm5ScmlnVU1NaGRhU3hta0RXTk55Z24xekFQMGhVQWs2em9G?oc=5"
